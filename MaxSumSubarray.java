@@ -12,7 +12,9 @@ public class MaxSumSubarray {
 
         for(int i=k;i<arr.length;i++){
             sum=sum-arr[i-k]+arr[i];
-            
+            if (sum>maxSum){
+                maxSum=sum;
+            }
             
         }
         System.out.println("maximum subArray: "+ maxSum);
